@@ -1,1 +1,1 @@
-print("Bienvenido a la aventura misteriosa...")
+ print("Comienzas tu viaje en la aldea inicial...")
