@@ -1,0 +1,1 @@
+print("Bienvenido a la aventura misteriosa...")
